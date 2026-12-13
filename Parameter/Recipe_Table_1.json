@@ -1,0 +1,101 @@
+{
+  "version": 1,
+  "station": 1,
+  "name": "工位 1 基础执行步骤",
+  "steps": [
+    {
+      "action": "z_move",
+      "target": -3150.0,
+      "speed": 6000.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "Z 轴下降"
+    },
+    {
+      "action": "dual_rotate",
+      "target": 540.0,
+      "speed": 540.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "卡入垫片",
+      "force_target": -90.0,
+      "force_speed": 180.0
+    },
+    {
+      "action": "dual_rotate",
+      "target": 540.0,
+      "speed": 90.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "卡入垫片",
+      "force_target": 90.0,
+      "force_speed": 180.0
+    },
+    {
+      "action": "force_rotate",
+      "target": -8.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "垫片回正"
+    },
+    {
+      "action": "force_rotate",
+      "target": -34.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "顺时针平面力起点"
+    },
+    {
+      "action": "auto_tighten",
+      "target": 0,
+      "speed": 0,
+      "dwell": 0,
+      "sample": false,
+      "note": ""
+    },
+    {
+      "action": "force_rotate",
+      "target": 6.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "垫片回正"
+    },
+    {
+      "action": "force_rotate",
+      "target": 0.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "测力轴回 0"
+    },
+    {
+      "action": "z_move",
+      "target": 0.0,
+      "speed": 6000.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "Z 轴回 0"
+    },
+    {
+      "action": "nut_rotate",
+      "target": 0.0,
+      "speed": 720.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "螺母轴回 0"
+    },
+    {
+      "action": "nut_rotate",
+      "target": 15.0,
+      "speed": 360.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "螺母轴回 0"
+    }
+  ],
+  "torque_min": 24.5,
+  "torque_max": 26.0
+}

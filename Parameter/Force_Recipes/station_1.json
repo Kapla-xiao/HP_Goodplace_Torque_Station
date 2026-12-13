@@ -1,0 +1,87 @@
+{
+  "version": 1,
+  "station": 1,
+  "name": "工位 1 基础执行步骤",
+  "steps": [
+    {
+      "action": "z_move",
+      "target": -3000.0,
+      "speed": 3500.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "Z 轴下降"
+    },
+    {
+      "action": "force_rotate",
+      "target": -90.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "卡入垫片"
+    },
+    {
+      "action": "force_rotate",
+      "target": 90.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "卡入垫片"
+    },
+    {
+      "action": "force_rotate",
+      "target": 5.0,
+      "speed": 180.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "垫片回正"
+    },
+    {
+      "action": "force_rotate",
+      "target": -20.0,
+      "speed": 30.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "平面力"
+    },
+    {
+      "action": "force_rotate",
+      "target": -80.0,
+      "speed": 15.0,
+      "dwell": 0.0,
+      "sample": true,
+      "note": "平面力"
+    },
+    {
+      "action": "force_rotate",
+      "target": -15.0,
+      "speed": 15.0,
+      "dwell": 0.0,
+      "sample": true,
+      "note": "平面力"
+    },
+    {
+      "action": "force_rotate",
+      "target": 5.0,
+      "speed": 30.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "测力轴回 0"
+    },
+    {
+      "action": "force_rotate",
+      "target": 0.0,
+      "speed": 30.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "测力轴回 0"
+    },
+    {
+      "action": "z_move",
+      "target": 0.0,
+      "speed": 3500.0,
+      "dwell": 0.0,
+      "sample": false,
+      "note": "Z 轴回 0"
+    }
+  ]
+}
